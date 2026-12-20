@@ -12,4 +12,4 @@ def show_time() -> None:
 
 if __name__ == "__main__":
     print(greet("світ"))
-    show_time();;;;;;;;;;
+    show_time()
