@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мій сайт</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: linear-gradient(135deg, #161426, #261c45);
+      color: #f4f2ff;
+    }
+
+    .card {
+      text-align: center;
+      padding: 48px 40px;
+      max-width: 480px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(168, 130, 255, 0.25);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 14px;
+      color: #c4a7ff;
+    }
+
+    p {
+      font-size: 1rem;
+      line-height: 1.6;
+      color: #d6d0ea;
+      margin-bottom: 24px;
+    }
+
+    a {
+      display: inline-block;
+      padding: 12px 26px;
+      border-radius: 10px;
+      background: #7c4dff;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    a:hover {
+      background: #916bff;
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Мій навчальний сайт</h1>
+    <p>Це проєкт для практики веброзробки, Git та GitHub.</p>
+    <a href="#">Дізнатися більше</a>
+  </div>
+</body>
+</html>
