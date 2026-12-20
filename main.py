@@ -10,6 +10,9 @@ def show_time() -> None:
     print(f"Поточний час: {now}")
 
 
-if __nameTRUE__ == "__main__":
+
+
+if __name__ == "__main__":
+
     print(greet("світ"))
     show_time()
